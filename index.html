@@ -20,13 +20,397 @@
 		<div class="slides">
 
 			<section>
-				<h2>Mosscap</h2>
+				<h1>Mosscap</h1>
 				<h3>The impossible Rails fork</h3>
 				<p>James Smith // floppy.org.uk</p>
 				<p>@Floppy@mastodon.me.uk</p>
 			</section>
 
-		</div>
+			<section>
+
+  			<section>
+          <h2>Why?</h2>
+   			</section>
+
+        <section>
+          <blockquote>I  want to just be able to make a site without feeling spiritually gross afterwards</blockquote>
+          <caption>- Jon "Hex" Carter</caption>
+   			</section>
+
+        <section>
+          <blockquote>Just use something else instead!</blockquote>
+          <caption>- people who don't have an existing product to maintain</caption>
+          <p>New project? Don't use Rails or Mosscap, use Hanami!</p>
+    		</section>
+
+        <section>
+          <blockquote>It's open source, if you don't like it just fork it</blockquote>
+          <caption>- some other idiots</caption>
+        </section>
+
+			</section>
+
+			<section>
+       	<section>
+          <h2>Who?</h2>
+        </section>
+
+       	<section>
+          <h3>Meet Mosscap</h3>
+          <img style="height: 5rem" src="https://mosscap.dev/images/mosscap-logo.avif">
+          <p>Community of people who want to do <em>something</em></p>
+          <p>180 members in our Matrix space</p>
+          <p><a href="https://mosscap.dev">mosscap.dev</a></p>
+        </section>
+
+        <section>
+          <img  style="width: 30%" src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1600789291i/40864002.jpg">
+          <img  style="width: 30%" src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1733422002i/40864030.jpg">
+          <br/>
+          <caption>"Monk & Robot" by Becky Chambers</caption>
+        </section>
+
+       	<section>
+          <h3>Humans</h3>
+          <p>A few folks you might know:</p>
+          <ul>
+            <li>Lucas Dohmen, author of "The Rails 8 Way"</li>
+            <li>Mike Hoye, community management ++ at Mozilla</li>
+            <li>Justin Collins, creator of Brakeman</li>
+          </ul>
+        </section>
+
+       	<section>
+          <h3>Community first</h3>
+          <blockquote>
+            You don't just acquire dependencies on code; you acquire dependencies on the people behind it.
+          </blockquote>
+          <caption>- Mike Hoye (paraphrased)</caption>
+        </section>
+
+       	<section>
+          <blockquote>
+            Mosscap is a Rails fork that does not tolerate nazis, transphobes, racists, or any kind of bigotry. We aim to build a community where people of all backgrounds and experience levels can feel respected, and can share and grow. A place and framework for people to be proud of, and feel safe within.
+          </blockquote>
+          <caption>- stolen from Hanami</caption>
+        </section>
+
+        <section>
+          <h3>Sociocracy</h3>
+          <p>
+            No BDFLs. Ever.
+          </p>
+          <p>People self-organize into "circles": governance, comms, security, development, ops, docs, community</p>
+          <p>Circles choose a delegator</p>
+          <p>Delegators handle cross-circle issues & meet monthly </p>
+        </section>
+
+      </section>
+
+			<section>
+       	<section>
+          <h2>What?</h2>
+   			</section>
+
+    		<section>
+          <h3>Lots of essentials</h3>
+          <ul>
+            <li>Build trust</li>
+            <li>Healthy & diverse community</li>
+            <li>Security processes</li>
+          </ul>
+   			</section>
+
+    		<section>
+          <h3>The technical problem</h3>
+          <img style="width:90%" src="https://static0.moviewebimages.com/wordpress/wp-content/uploads/article/13V3t5c0063FbcIjg0jsoQGLzeteO1.jpg">
+   			</section>
+
+    		<section>
+          <h3>We can't <em>just</em> change Rails</h3>
+          <p>
+            Lots of things rely on it, e.g. Devise, doorkeeper, so many more.
+          </p>
+   			</section>
+
+      <section>
+          <img style="width:60%" src="https://static.tvtropes.org/pmwiki/pub/images/indyswap_4458.jpg">
+          <p>We need to swap out Rails <em>without anything else realising</em></p>
+        </section>
+
+   			<section>
+          <h3>What do we fork?</h3>
+          <p>There's <code>actionpack, actionview, activemodel, activerecord, activesupport, railties, actionmailer, activejob, actioncable, activestorage, actiontext, actionmailbox, builder, nokogiri, rails-dom-testing, rails-html-sanitizer, thor, zeitwerk, turbo, stimulus</code></p>
+   			</section>
+
+   			<section>
+          <p>
+            <code>rails new --minimal</code>
+          </p>
+          <ul>
+            <li><code>actionpack</code></li>
+            <li><code>actionview</code></li>
+            <li><code>activemodel</code></li>
+            <li><code>activerecord</code></li>
+            <li><code>railties</code></li>
+            <li><code>+ activesupport</code></li>
+          </ul>
+   			</section>
+
+   			<section>
+          <h3>
+            NOT
+          </h3>
+          <ul>
+            <li><code>activejob</code></li>
+            <li><code>actionmailer</code></li>
+            <li><code>activestorage</code></li>
+            <li><code>actioncable</code></li>
+            <li><code>actionmailbox</code></li>
+            <li><code>...etc etc</code></li>
+          </ul>
+   			</section>
+
+      <section>
+          <img style="width:90%" src="https://pbblogassets.s3.amazonaws.com/uploads/2016/05/Raider-of-the-Lost-Ark-Boulder.jpg">
+          <p>We need to swap out Rails without <em>Rails</em> realising</p>
+        </section>
+      </section>
+
+     	<section>
+       	<section>
+          <h2>When?</h2>
+        </section>
+
+   			<section>
+          <h3>When to fork?</h3>
+          <ul>
+            <li>8.0.3? (when "As I Remember London" was written)</li>
+            <li>8.1.3? (when the community started)</li>
+            <li>8.2? (probably coming soon at RailsWorld)</li>
+          </ul>
+   			</section>
+
+   			<section>
+          <h3>RailsWorld 2026</h3>
+          <blockquote>
+            This is the most confusing funeral I’ve ever experienced
+          </blockquote>
+          <caption>- Stefan Lindbohm</caption>
+   			</section>
+
+        <section>
+          <iframe style="width:90%; aspect-ratio:2" src="https://rubyonrails.org"></iframe>
+        </section>
+
+        <section>
+          <h3>RIP</h3>
+          <p>"Optimize for programmer happiness"</p>
+          <p>"Exalt beautiful code"</p>
+        </section>
+
+        <section>
+          <img style="width:40%" src="https://poignant.guide/images/the.foxes-4c.png">
+        </section>
+
+     	  <section>
+          <h3>Fork @ 8.1.4</h3>
+          <p>Because who knows when 8.2 will appear...</p>
+   			</section>
+      </section>
+
+     	<section>
+       	<section>
+          <h2>How?</h2>
+        </section>
+
+       	<section>
+          <h3>Splitting up the monorepo</h3>
+          <p>Rails is big ...</p>
+          <p>... but many of the individual parts are not.</p>
+          <p>Separating out should give us easier onboarding.</p>
+        </section>
+
+       	<section>
+          <h3>Keep history?</h3>
+          <p>Yes, both for trust and future debugging.</p>
+          <p>Didn't make things easy though. Lots of <code>git filter</code> required.</p>
+          <p>Reproducible process, so we can build trust.</p>
+        </section>
+
+   			<section>
+          <h3>Naming</h3>
+          <table>
+            <tr><td><code>rails</code></td><td>→</td><td><code>mosscap</code></td></tr>
+            <tr><td><code>railties</code></td><td>→</td><td><code>mosscap_core</code></td></tr>
+            <tr><td><code>activesupport</code></td><td>→</td><td><code>mosscap_support</code></td></tr>
+            <tr><td><code>activemodel</code></td><td>→</td><td><code>mosscap_model</code></td></tr>
+            <tr><td><code>activerecord</code></td><td>→</td><td><code>mosscap_record</code></td></tr>
+            <tr><td><code>actionview</code></td><td>→</td><td><code>mosscap_view</code></td></tr>
+            <tr><td><code>actionpack</code></td><td>→</td><td><code>mosscap_http</code></td></tr>
+          </table>
+   			</section>
+
+   			<section>
+          <blockquote>is it activesupport or active_support? actionpack or action_pack? activeview or actionview?</blockquote>
+          <p>🎉 No longer! 🎉</p>
+   			</section>
+
+   			<section>
+          <h3>No more lockstep versioning</h3>
+          <blockquote>OMG Rails has a critical vulnerability, update everything!</blockquote>
+          <p>vs</p>
+          <blockquote>Actually it's just ActiveStorage, no need to panic.</blockquote>
+          <p>Let's let semantic versioning do its job.</p>
+   			</section>
+
+        <section>
+          <h3>Architecture decisions</h3>
+          <p>All these choices help us maintain the fork more easily</p>
+          <p>https://codeberg.org/mosscap/architecture-decisions</p>
+    		</section>
+      </section>
+
+ 			<section>
+        <section>
+          <h2>Code</h2>
+   			</section>
+
+   			<section>
+          <h3>Gem aliases</h3>
+          <pre><code data-trim class="language-ruby">
+            gem "mosscap_core"
+
+            # Enable Mosscap / Rails compatibility for gem resolution
+            path ".mosscap-compat" do
+              gem "rails"
+              gem "railties"
+            end
+          </code></pre>
+          <caption>Gemfile</caption>
+          <pre><code data-trim class="language-ruby">
+            Gem::Specification.new do |s|
+              s.name        = "railties"
+              s.version     = "8.1.4-mosscap"
+              s.summary     = "Gem alias for use with mosscap"
+              s.authors     = ["n/a"]
+            end
+          </code></pre>
+          <caption>.mosscap-compat/railties.gemspec</caption>
+   			</section>
+
+   			<section>
+          <h3>Rewriting requires</h3>
+          <pre><code data-trim class="language-ruby">
+            require 'mosscap'
+
+            Rails = Mosscap
+
+            module Kernel
+              alias_method :mosscap_original_require, :require
+              class << self
+                alias_method :mosscap_original_require, :require
+              end
+              def require(path)
+                mosscap_original_require path.sub(/^rails\//, "mosscap/")
+              end
+            end
+          </code></pre>
+          <caption>.mosscap-compat/lib/rails.rb</caption>
+   			</section>
+
+   			<section>
+          <h3>Get the tests passing</h3>
+          <p>
+            Rails's tests are <em>not</em> built to run in isolation!
+          </p>
+          <p>
+            Most gems are OK. Getting green CI on <code>railties</code> took <em>ages</em>.
+          </p>
+          <p>
+            We got everything passing before changing <em>anything</em>. And found some testing bugs!
+          </p>
+   			</section>
+
+   			<section>
+          <h3>Changing the names</h3>
+          <p>
+            Trying <em>not</em> just to do a global search-and-replace. Need to change the <em>right</em> things and be sure it's correct.
+          </p>
+          <p>
+            Some gems... easy.
+          </p>
+          <p>
+            Once again, <code>railties</code> (or rather <code>mosscap_core</code>) is a pain.
+          </p>
+   			</section>
+
+   			<section>
+          <h3>Chicken vs Egg</h3>
+          <p>
+            All the gems depend on <code>mosscap_core</code>.
+          </p>
+          <p>
+            <code>mosscap_core</code>'s generator tests use all the gems.
+          </p>
+          <p>
+            (Maybe we need another split?)
+          </p>
+   			</section>
+
+ 			</section>
+      <section>
+        <section>
+          <h2>Usage</h2>
+   			</section>
+
+        <section>
+          <h3>Simple 437-step process</h3>
+          <ul>
+            <li>Split out <code>gem "rails"</code> into the gems you actually use.</li>
+            <li>Replace <code>railties</code> with <code>mosscap_core</code> from codeberg.</li>
+            <li>Add <code>.mosscap-compat</code> gem aliases.</li>
+            <li><code>s/Rails/Mosscap/g</code></li>
+            <li>Fix the other stuff that broke.</li>
+            <li>...</li>
+            <li>Yay! Mosscap!</li>
+          </ul>
+     	  </section>
+
+        <section>
+          <h3>Eventual process</h3>
+          <ul>
+            <li>Replace <code>gem "rails"</code> with <code>gem "mosscap"</code>.</li>
+            <li>Run <code>bin/mosscap g mosscap:switch</code> (or something like that)</li>
+            <li>Yay! Mosscap!</li>
+          </ul>
+     	  </section>
+
+ 			  <section>
+          <h3>Does it work?</h3>
+          <p>Yes!</p>
+          <p><a href="https://github.com/manyfold3d/manyfold/pull/7800">manyfold3d/manyfold#7800</a></p>
+          <p>Using <code>mosscap_core</code> instead of <code>railties</code>.</p>
+          <p>Full app using <code>cocooned, noticed, phlex, turbo, stimulus, devise, doorkeeper</code></p>
+   			</section>
+
+        <section>
+          <h3>So can I use it?</h3>
+          <p>... not <em>quite</em> yet!</p>
+          <p>alpha releases... soon!</p>
+          <p>then migration scripts & docs</p>
+          <p>maybe alphas sometime in January?</p>
+   			</section>
+      </section>
+
+ 			<section>
+        <h2>Help!</h2>
+        <p><a href="https://mosscap.dev">mosscap.dev</a></p>
+        <p>Whatever skills and time you have, we need them!</p>
+        <p>We <em>particularly</em> need more diversity!</p>
+ 			</section>
+
+    </div>
 	</div>
 
 	<script src="dist/reveal.js"></script>
